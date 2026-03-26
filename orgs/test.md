@@ -3,13 +3,14 @@ orgs_id: "2"
 title: "Test 组织"
 description: "致力于研究跨维度交互技术与幻想乡生态保护的非营利性技术组织。"
 founded: "2024-01-01"
+joined_at: "2025-01-01"
 leader: "Tano"
-members_count: 12
+members_count: 15
 website: "https://example.com"
 github: "https://github.com/..."
 status: "Verified"
 theme:
-  logo: "line-md:bell-alert"
+  logo: "/orgs/aimi.jpg"
   primaryColor: "#7c3aed"
   bgImage: "/orgs/test.jpg"
   sidebarOpacity: 0.8
